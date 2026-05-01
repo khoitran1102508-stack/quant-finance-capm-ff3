@@ -1,0 +1,20 @@
+{
+  "average_adjusted_r_squared_capm": 0.7677900597299149,
+  "average_adjusted_r_squared_ff3": 0.9073011856605762,
+  "average_adjusted_r_squared_improvement": 0.13951112593066128,
+  "ff3_improved_count": 25,
+  "total_portfolios": 25,
+  "ff3_improved_proportion": 1.0,
+  "mean_absolute_alpha_capm": 0.0015421292788175,
+  "mean_absolute_alpha_ff3": 0.0011387639001996,
+  "smb_significant_count": 25,
+  "smb_significant_proportion": 1.0,
+  "hml_significant_count": 25,
+  "hml_significant_proportion": 1.0,
+  "best_improvement_portfolio": "S1_BM5",
+  "best_improvement_value": 0.3062573283941516,
+  "weakest_improvement_portfolio": "S5_BM2",
+  "weakest_improvement_value": 0.0117385534841694,
+  "sample_start_date": "1926-07-01",
+  "sample_end_date": "2026-02-01"
+}

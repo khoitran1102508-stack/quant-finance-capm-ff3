@@ -1,0 +1,68 @@
+Validation report
+PASS: Dataset exists at /Users/khoitran/Documents/quant-finance-capm-ff3/data/processed/clean_monthly_data.csv
+PASS: Required column present: date
+PASS: Required column present: Mkt-RF
+PASS: Required column present: SMB
+PASS: Required column present: HML
+PASS: Required column present: RF
+PASS: Required column present: S1_BM1
+PASS: Required column present: S1_BM2
+PASS: Required column present: S1_BM3
+PASS: Required column present: S1_BM4
+PASS: Required column present: S1_BM5
+PASS: Required column present: S2_BM1
+PASS: Required column present: S2_BM2
+PASS: Required column present: S2_BM3
+PASS: Required column present: S2_BM4
+PASS: Required column present: S2_BM5
+PASS: Required column present: S3_BM1
+PASS: Required column present: S3_BM2
+PASS: Required column present: S3_BM3
+PASS: Required column present: S3_BM4
+PASS: Required column present: S3_BM5
+PASS: Required column present: S4_BM1
+PASS: Required column present: S4_BM2
+PASS: Required column present: S4_BM3
+PASS: Required column present: S4_BM4
+PASS: Required column present: S4_BM5
+PASS: Required column present: S5_BM1
+PASS: Required column present: S5_BM2
+PASS: Required column present: S5_BM3
+PASS: Required column present: S5_BM4
+PASS: Required column present: S5_BM5
+PASS: Required column present: EXCESS_S1_BM1
+PASS: Required column present: EXCESS_S1_BM2
+PASS: Required column present: EXCESS_S1_BM3
+PASS: Required column present: EXCESS_S1_BM4
+PASS: Required column present: EXCESS_S1_BM5
+PASS: Required column present: EXCESS_S2_BM1
+PASS: Required column present: EXCESS_S2_BM2
+PASS: Required column present: EXCESS_S2_BM3
+PASS: Required column present: EXCESS_S2_BM4
+PASS: Required column present: EXCESS_S2_BM5
+PASS: Required column present: EXCESS_S3_BM1
+PASS: Required column present: EXCESS_S3_BM2
+PASS: Required column present: EXCESS_S3_BM3
+PASS: Required column present: EXCESS_S3_BM4
+PASS: Required column present: EXCESS_S3_BM5
+PASS: Required column present: EXCESS_S4_BM1
+PASS: Required column present: EXCESS_S4_BM2
+PASS: Required column present: EXCESS_S4_BM3
+PASS: Required column present: EXCESS_S4_BM4
+PASS: Required column present: EXCESS_S4_BM5
+PASS: Required column present: EXCESS_S5_BM1
+PASS: Required column present: EXCESS_S5_BM2
+PASS: Required column present: EXCESS_S5_BM3
+PASS: Required column present: EXCESS_S5_BM4
+PASS: Required column present: EXCESS_S5_BM5
+PASS: At least 25 portfolio return columns exist (25)
+PASS: No fully missing columns (none)
+PASS: Date column is valid and non-missing
+PASS: No duplicated months (0)
+PASS: All non-date columns numeric (yes)
+PASS: Returns appear to be decimal scale; max 95th percentile abs = 0.2123
+PASS: Excess returns equal portfolio returns minus RF
+
+Number of observations: 1196
+Start date: 1926-07-01
+End date: 2026-02-01

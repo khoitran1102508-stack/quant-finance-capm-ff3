@@ -1,0 +1,18 @@
+Model summary
+
+Models estimated for each of the 25 size and book-to-market portfolios:
+- CAPM: excess return on Mkt-RF
+- Fama-French three-factor model: excess return on Mkt-RF, SMB, and HML
+
+Average conventional OLS model fit:
+model  average_r_squared  average_adjusted_r_squared  mean_absolute_alpha  portfolios
+ CAPM           0.767984                    0.767790             0.001542          25
+  FF3           0.907534                    0.907301             0.001139          25
+
+Robust HC3 factor significance counts for FF3 at the 5 percent level:
+SMB: 25 of 25 portfolios
+HML: 22 of 25 portfolios
+
+Full machine-readable outputs:
+- results/model_outputs/model_results.csv
+- results/model_outputs/model_results_robust.csv

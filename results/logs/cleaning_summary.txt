@@ -1,0 +1,13 @@
+Cleaning summary
+Factor observations: 1196
+Portfolio observations: 1196
+Merged observations: 1196
+Date range: 1926-07-01 to 2026-02-01
+Number of portfolio return columns: 25
+Number of excess return columns: 25
+Missing values in merged dataset: 0
+Duplicated months in merged dataset: 0
+All non-date columns numeric: True
+
+Missing values by column:
+None

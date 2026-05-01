@@ -1,0 +1,5 @@
+Download log
+Run date: 2026-05-01
+
+SUCCESS: Fama/French 3 Factors monthly -> /Users/khoitran/Documents/quant-finance-capm-ff3/data/raw/F-F_Research_Data_Factors_CSV.zip (12.7 KB)
+SUCCESS: 25 Portfolios Formed on Size and Book-to-Market monthly -> /Users/khoitran/Documents/quant-finance-capm-ff3/data/raw/25_Portfolios_5x5_CSV.zip (533.2 KB)
